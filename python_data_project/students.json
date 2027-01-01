@@ -1,0 +1,5 @@
+[
+  {"name": "Aarav", "scores": {"Math": 88, "English": 82, "Science": 91, "History": 78, "Computer": 95, "Physics": 86, "Chemistry": 89}},
+  {"name": "Priya", "scores": {"Math": 94, "English": 91, "Science": 90, "History": 88, "Computer": 97, "Physics": 92, "Chemistry": 93}},
+  {"name": "Rahul", "scores": {"Math": 76, "English": 84, "Science": 79, "History": 81, "Computer": 88, "Physics": 74, "Chemistry": 80}}
+]
