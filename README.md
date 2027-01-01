@@ -1,3 +1,15 @@
+# AccuKnox Assignment — Manoj Madar
+
+- **Assignment 1 (Python + SQLite project):** this repository — code in `python_data_project/`, run instructions and output screenshots below.
+  - Task 4, most complex Python code I have written: this project, `python_data_project/main.py`.
+  - Task 5, most complex database code I have written: Varli Site Manager (Firebase database with access rules) — https://varli-site-manager.pages.dev/ — and the SQLite code in this project.
+- **Assignment 2 (LLM questions):** [ASSIGNMENT_2_LLM.md](ASSIGNMENT_2_LLM.md)
+- **Assignment 3 (proud project):** [ASSIGNMENT_3_PROUD_PROJECT.md](ASSIGNMENT_3_PROUD_PROJECT.md)
+
+**AI use declaration:** I used an AI assistant for guidance, documentation formatting, checking outputs, fixing the local student-API demo setup, and uploading to GitHub. The project, answers and video explanation are presented by me, and I can explain them.
+
+---
+
 # Student and Library Data Project
 
 ## Project overview
