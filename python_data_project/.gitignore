@@ -1,0 +1,4 @@
+__pycache__/
+*.py[cod]
+project.db
+student_averages.png
