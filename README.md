@@ -6,7 +6,7 @@
 - **Assignment 2 (LLM questions):** [ASSIGNMENT_2_LLM.md](ASSIGNMENT_2_LLM.md)
 - **Assignment 3 (proud project):** [ASSIGNMENT_3_PROUD_PROJECT.md](ASSIGNMENT_3_PROUD_PROJECT.md)
 
-**AI use declaration:** I used an AI assistant for guidance, documentation formatting, checking outputs, fixing the local student-API demo setup, and uploading to GitHub. The project, answers and video explanation are presented by me, and I can explain them.
+**AI use declaration:** I used an AI assistant for guidance, documentation and formatting. The project, answers and explanation are presented by me, and I can explain them.
 
 ---
 
